@@ -196,6 +196,13 @@ footer a:hover{color:var(--ink)}
   .bar nav,footer{display:none}
   body{font-size:11pt}
 }
+
+/* contact page follows the centred project page layout */
+.page.project .contact-list{margin-left:auto;margin-right:auto}
+@media (max-width:640px){
+  .page.project .contact-list div{align-items:center}
+  .page.project .contact-list dd{text-align:center}
+}
 </style>
 </head>
 <body>
@@ -210,7 +217,7 @@ footer a:hover{color:var(--ink)}
   </nav>
 </header>
 <main>
-<div class="page">
+<div class="page project">
   <h1>Contact</h1>
   <p class="meta">Auckland, New Zealand</p>
   <hr class="hr">
